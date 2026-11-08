@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:6A3DE8,100:8E54E9&height=240&section=header&text=Md.%20Jubaer%20Mahmud%20Sarker&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Django%20REST%20Framework%20%7C%20PostgreSQL&descAlignY=58&descSize=19&descColor=c9d1d9" width="100%" />
-
+ 
 <br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=8E54E9&center=true&vCenter=true&random=false&width=700&lines=Hey+there!+I'm+Jubaer+👋;Backend+Developer+%7C+Python+%26+Django;Crafting+Scalable+REST+APIs+⚡;Open+Source+Enthusiast+🌍;Always+Learning%2C+Always+Building+🚀)](https://git.io/typing-svg)
