@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:6A3DE8,100:8E54E9&height=240&section=header&text=Md.%20Jubaer%20Mahmud%20Sarker&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20Django%20REST%20Framework%20%7C%20PostgreSQL&descAlignY=58&descSize=19&descColor=c9d1d9" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:6A3DE8,100:8E54E9&height=240&section=header&text=Md.%20Jubaer%20Mahmud%20Sarker&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Odoo.Sh&descAlignY=58&descSize=19&descColor=c9d1d9" width="100%" />
  
 <br>
 
